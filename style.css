@@ -1,0 +1,656 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+
+}
+
+a {
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+header {
+    background-color: white;
+    padding-top: 11px;
+    padding-bottom: 11px;
+
+
+}
+
+.container {
+max-width: 1220px;
+margin: 0 auto;
+
+}
+
+.wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+
+
+
+}
+
+.menus {
+    display: flex;
+    gap: 20px;
+    left: 28px;
+    padding-right: 195px;
+}
+
+.menus a{
+    color: #737373;
+}
+
+#chap {
+    padding-top: 11px;
+    right: 195px;
+}
+
+#hero {
+    padding-left: 197px;
+    padding-top: 104px;
+    padding-bottom: 188px;
+    background-image: url("./cover\ \(10\).png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+
+}
+
+.hero-title {
+    font-size: 58px;
+    color: #252B42;
+}
+
+.hero-desc {
+    font-size: 20px;
+    color: #737373;
+}
+
+#btn {
+    width: 185px;
+    height: 48px;
+    border-radius: 37px;
+    background-color: #FFA62B;
+    color: rgb(221, 221, 221);
+    gap: 10px;
+    border: 1px solid #00A0C1;
+    margin-top: 35px;
+    border: none;
+    
+}
+
+#btn2 {
+
+    width: 154px;
+    height: 48px;
+    border-radius: 37px;
+    color: #00A0C1;
+    margin-top: 35px;
+    
+    border: none;
+}
+
+
+
+
+.wrapper-list {
+    display: flex;
+    margin-top: -80px;
+    justify-content: space-around;
+    gap: 40px;
+}
+
+.wrapper-title {
+    font-family: Montserrat;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 32px;
+    letter-spacing: 0.1px;
+
+}
+
+.wrapper-text {
+    font-family: Montserrat;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0.2px;
+
+}
+
+.wrapper-item3 {
+    text-align: center;
+    margin-top: 20px;
+    align-items: center;
+  background-color: white;
+    box-shadow: 1px 1px 1px 1px blue;
+    width: 300px;
+    height: 200px;
+    border: none;
+    margin-top: -5px;
+    border-radius: 15px;
+    transition: 0.3s ease-in-out;
+}
+
+.wrapper-item2 {
+    text-align: center;
+    margin-top: 20px;
+    align-items: center;
+    background: #FFF;
+    box-shadow: 1px 1px 1px 1px blue;
+    width: 300px;
+    height: 200px;
+    border: none;
+    margin-top: -10px;
+    border-radius: 15px;
+    transition: 0.3s ease-in-out;
+}
+
+.wrapper-item1 {
+    text-align: center;
+    margin-top: 20px;
+    align-items: center;
+    background: #FFF;
+    box-shadow: 1px 1px 1px 1px blue;
+    width: 300px;
+    height: 200px;
+    border: none;
+    margin-top: -10px;
+    border-radius: 15px;
+    transition: 0.3s ease-in-out;
+
+
+}
+.wrapper-item2:hover{
+    background-color: blue;
+    color: white;
+}
+.wrapper-item1:hover{
+    background:#591dff ;
+    color: white;
+}
+.wrapper-item3:hover{
+    background-color: #591dff;
+    color: white;
+}
+.wrapper-title1{font-family: Montserrat;
+    display: flex;
+    justify-content: center;
+font-weight: 700;
+font-size: 40px;
+line-height: 57px;
+letter-spacing: 0.2px;
+
+}
+.wrapper-text1{
+font-family: Montserrat;
+font-weight: 500;
+font-size: 14px;
+line-height: 20px;
+letter-spacing: 0.2px;
+text-align: center;
+}
+
+
+.wrapper-item5{
+     text-align: center;
+    margin-top: 20px;
+    align-items: center;
+    background: #FFF;
+    box-shadow: 2px 2px 2px 2px gray;
+    width: 200px;
+    height: 200px;
+   border: none;
+    margin-top: -10px;}
+    .wrapper-item5:hover{
+        background-color: #591dff;
+        color: white;
+    }
+  
+.wrapper-list1{
+    
+    display: flex;
+    margin-top: 80px;
+    justify-content: space-around;
+  
+
+}
+.wrapper-item5:hover{
+    background-color: white;
+    color: #737373;
+}
+.wrapper-list:hover{
+    background-color: white;
+    color: gray;
+
+}
+.wrapper-item6{
+   text-align: center;
+    margin-top: 20px;
+    align-items: center;
+    background: #FFF;
+    box-shadow:2px 2px 2px 2px  gray;
+    width: 200px;
+    height: 210px;
+    border: none;
+    margin-top: -10px;
+    
+}
+.wrapper-item7{
+     text-align: center;
+    margin-top: 20px;
+    align-items: center;
+    background: #FFF;
+    box-shadow:2px 2px 2px 2px gray ;
+    width: 200px;
+    height: 210px;
+    border: none;
+    margin-top: -10px;
+    
+
+}
+.wrapper-item8{
+        text-align: center;
+    margin-top: 20px;
+    align-items: center;
+    background: #FFF;
+    box-shadow: 2px 2px 2px 2px gray;
+    width: 200px;
+    height: 210px;
+    border: none;
+    margin-top: -10px;
+    
+    
+}
+.wrapper-title2{
+    font-size:40px ;
+color: #252B42;
+}
+
+.wrapper-title3{
+font-size: 16px ;
+color: #737373;
+}
+.wrapper-title4{
+font-size: 40px;
+color: #252B42;
+}
+.wrapper-title5{
+    font-size:16px ;
+    color: #737373;
+}
+.wrapper-title6{
+font-size: 40px;
+color: #252B42;
+}
+.wrapper-title7{
+font-size:16px ;
+color: #737373;
+}
+
+.wrapper-title8{
+font-size: 40px;
+color: #252B42;
+}
+.wrapper-title9{
+    font-size:16px ;
+    color: #737373;
+}
+
+.wrapper-title10{
+
+    display: flex;
+    margin-top: 80px;
+    justify-content: space-around;
+    font-family: Montserrat;
+font-weight: 700px;
+font-size: 40px;
+line-height: 57px;
+letter-spacing: 0.2px;
+
+
+}
+.wrapper-text20{
+    display: flex;
+    margin-top: 10px ;
+    justify-content: center;
+    font-family: Montserrat;
+font-weight: 500 px;
+font-size: 14px;
+line-height: 20px;
+letter-spacing: 0.2px;
+text-align: center;
+
+}
+.wrapper-list10{
+     display: flex;
+    margin-top: 80px;
+    justify-content: space-around;
+}
+.wrapper-title10{
+    font-family: Montserrat;
+font-weight: 700;
+font-size: 40px;
+line-height: 57px;
+letter-spacing: 0.2px;
+
+}
+.wrapper-nom{
+display: flex;
+justify-content: center;
+}
+.wrapper-nome{
+    display: flex;
+    justify-content: center;
+}
+.wrapper-hero{
+    display: flex;
+margin-top:50px ;
+margin-left: 180px;
+gap: 150px;
+
+}
+.umar{
+    display: flex ;
+
+    margin-top: 50px;
+    margin-left: 60px;
+}
+.tanishuv{
+    top: 370px; 
+    left: 1020px;
+    width: 325px;
+    height: 418px;
+    gap: 30px;
+}
+.fox{
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0.2px;
+    color: #252B42;
+}
+.thing{
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0.2px;
+    color: #737373;
+}
+.the, .quick{
+    display: flex;
+    width: 300px;
+    height: 77px;
+border-radius: 9px;
+
+}
+.texst{
+    margin-left: 30px;
+}
+#tost{
+    color: #252B42;
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 57px;
+    letter-spacing: 0.2px;
+}
+.paragraf{
+    margin-top: 15px;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0.2px;
+    color: #737373;
+}
+.carrrd{
+    margin-top: 40px;
+}
+.quick{
+    margin-top: 25px;
+
+}
+iframe{
+    width: 600px;
+    height: 400px;
+}
+.wrappertwo{
+    display:flex ;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+}
+.oxiri .container{
+    max-width: 1440px;
+    margin: 0 auto;
+}
+.oxiri{
+    padding-top: 100px;
+}
+.wrapperuch{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #16697A;
+    padding-top: 20px;
+    padding: 30px;
+    gap: 240px;
+    
+}
+.shep:hover{
+    background-color: black;
+    color: white;
+}
+.shep{
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+
+}
+.boy{
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+}
+.monn{
+padding: 20px;
+}
+.shex{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.bum{
+    align-items: center;
+    padding:10px ;
+}
+
+.pop{
+    font-size: 14px;
+}
+
+
+.shef:hover{
+    background-color: black;
+    color: white;
+}
+.shex:hover{
+    background-color: black;
+    color: white;
+}
+.nurbek{
+    font-size: 24px;
+    color: white;
+
+}
+.btn3{
+    border: 2px;
+    border-radius: 5px;
+    font-size: 20px;
+    padding:15px ;
+     background-color: #FFA62B;
+}
+.btn8{
+     border: 2px;
+    border-radius: 5px;
+    font-size: 20px;
+    padding:15px;
+    background-color: #FFA62B;
+
+}
+.namee{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Montserrat;
+font-weight: 700px;
+font-size: 40px;
+line-height: 57px;
+letter-spacing: 0.2px;
+
+}
+.user{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Montserrat;
+font-weight: 500;
+font-size: 14px;
+line-height: 20px;
+letter-spacing: 0.2px;
+text-align: center;
+
+}
+.shep{
+    width: 328px;
+height: 333 px;
+padding-top: 50px;
+padding-right: 40px;
+padding-bottom: 50px;
+box-shadow: 2px 2px 2px 2px gray;
+  transition: 0.3s ease-in-out;
+   border: none;
+   padding-bottom: 100px;
+   padding-right: 100px;
+   gap: 20px;
+
+}
+.pop{
+    gap: 15px;
+}
+.top{
+    gap: 15px;
+}
+.red{
+    display: flex;
+    gap: 60px;
+    padding-left: 120px;
+}
+.shef{
+      width: 328px;
+height: 333 px;
+padding-top: 50px;
+padding-right: 40px;
+padding-bottom: 50px;
+box-shadow: 2px 2px 2px 2px gray;
+  transition: 0.3s ease-in-out;
+   border: none;
+   padding-bottom: 100px;
+   padding-right: 100px;
+   gap: 20px;
+}
+.shex{
+          width: 328px;
+height: 333 px;
+padding-top: 50px;
+padding-right: 40px;
+padding-bottom: 50px;
+box-shadow: 2px 2px 2px 2px gray;
+  transition: 0.3s ease-in-out;
+   border: none;
+   padding-bottom: 100px;
+   padding-right: 100px;
+   gap: 20px;
+}
+.boy{
+    
+    justify-content: center;
+}
+.launch{
+    background-color: #16697A;
+    color: white;
+    display: flex;
+}
+input{
+    width: 1050px;
+    height: 56px;
+}
+.time{
+    width: 1050px;
+    height: 156px;
+}
+.spaces{
+    padding: 150px;
+}
+.col{
+    width: 450px;
+    height: 58px;
+}
+.launch{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+    padding: 120px;
+    font-size:14px ;
+}
+.sreach{
+    display: flex;
+    justify-content: space-between;
+ 
+    align-items: center;
+    justify-content: center;
+    gap: 213px;
+}
+a{
+    color: #FFF;
+}
+.malumot{
+     background-color: #16697A  ;
+}
+
+.num{
+    font-size:15px ;
+}
+
+.zike{
+    font-size: 15px;
+}
+
+.keyc{
+    font-size:15px ;
+}
+
+.lob{
+    font-size: 15px;
+}
+
+.mob{
+    font-size: 15px;
+}
+
+.text{
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
